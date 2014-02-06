@@ -82,30 +82,24 @@ Note also that Bernstein, Grosskurth, Shal and Pollard (above) all include
 detailed articles explaining the workings of their implementations. The have
 been omitted below for brevity.
 
-* [Four Interesting Build Tools](http://neilmitchell.blogspot.se/2012/02/four-interesting-build-tools.html)
+* [**A quick introduction to redo**](http://pozorvlak.livejournal.com/159621.html?nojs=1)
+  (by pozorvlak) – A introduction to Apenwarr redo, presented at the Glasgow.pm
+  Tech Talk. (January 14, 2011)
+
+* [**Redo from Scratch**](http://pozorvlak.livejournal.com/159126.html?nojs=1)
+  (by pozorvlak) – Starting off by saing ‘I think that djb redo will turn out
+  to be the Git of build systems‘ pozorvlak goes on to talk about the obstacles
+  redo faces in order to become ‘the git of build systems.’ (January 12, 2011)
+
+* [**Four Interesting Build Tools**](http://neilmitchell.blogspot.se/2012/02/four-interesting-build-tools.html)
   (by Neil Mitchell) – A brief informative and inspiring overview of the four
   build tools *redo, ninja, tup* and *fabricate,* summing up their respective
   approaches and weighing the pros and cons of each. (February 28, 2012)
 
-* [A quick introduction to redo](http://pozorvlak.livejournal.com/159621.html?nojs=1)
-  (by pozorvlak) – A introduction to Apenwarr redo, presented at the Glasgow.pm
-  Tech Talk. (January 14, 2011)
-
-* [Redo from scratch](http://pozorvlak.livejournal.com/159126.html?nojs=1) (by
-  pozorvlak) – Starting off by saing ‘I think that djb redo will turn out to be
-  the Git of build systems‘ pozorvlak goes on to talk about the obstacles redo
-  faces in order to become ‘the git of build systems.’ (January 12, 2011)
-
-* [Falsehoods programmers believe about build systems](http://pozorvlak.dreamwidth.org/174323.html)
+* [**Falsehoods Programmers Believe About Build Systems**](http://pozorvlak.dreamwidth.org/174323.html)
   (by pozorvlak) – A list of interesting points to any designer, or implementer
   of a build system. (December 6, 2012)
 
-* [Announcing `gup`, a fork of redo](https://groups.google.com/forum/#!topic/redo-list/HEITPe64D1Q) (by Tim Cuthbertson, on Redo Google Group)
-  Summary: Redo has a problem in that, if it is run with its statefiles
-  deleted, and there are previously generated targets still lying around, then
-  those generated targets are taken for source files, and are (silently) not
-  rebuilt. This is non-obvious, and requires manual intervention to fix. Gup
-  solves this problem.
-
-* [Scalable Build Systems: An Analysis of Tup](http://chadaustin.me/2010/06/scalable-build-systems-an-analysis-of-tup/)
-  (by Chad Austin, own website)
+* [**Scalable Build Systems: An Analysis of Tup**](http://chadaustin.me/2010/06/scalable-build-systems-an-analysis-of-tup/)
+  (by Chad Austin) – A detailed analysis of Tup, and comparison to the author’s
+  own build system *ibb*. (June 10, 2010)
