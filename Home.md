@@ -38,6 +38,9 @@ This is a list of some of its awesomeness (stuff marked ‘NYI’ is planned, bu
   build script for a target, then that target will automatically be deleted on
   next build. (Unless your target was manually modified, of course – see "Safe"
   above.)
+* **(NYI) Automatic builds** – Fix can be used in automatic mode, wherein it
+  uses inotify to detect source changes and automatically rebuild whenever
+  something changes.
 
 **From git:**
 
