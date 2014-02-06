@@ -2,6 +2,7 @@
 
 * [[Selling Points (in greater detail)|Selling Points]]
 * [[Inspiration and References]]
+* [[Glossary]]
 
 ### What Is the Purpose of Fix?
 
