@@ -1,4 +1,4 @@
-Well, you can *buy* fix (since it’s free), but if you could these would be my
+Well, you can't *buy* Fix (since it’s free), but if you could these would be my
 selling points. (Stuff marked ‘NYI’ is planned, but *Not Yet Implemented™*).
 
 **From redo:**
