@@ -6,10 +6,10 @@ I could find, so it’s not more than fair that I try to list them here. The lis
 is in chronological order, and dates are the first date of activity I could
 find for each project (date of first git commit, unless explicitly stated).
 
-* **[djb redo](http://cr.yp.to/redo.html)** (by Daniel J. Bernstein) –  In 2003
-  Bernstein wrote a series of notes on a hypothetical build system of his own
-  devising. He never publicly released any code, but his insightful comments
-  inspired many others.
+* **[djb redo](http://cr.yp.to/redo.html)** (by Daniel J. Bernstein) –
+  *Unimplemented.* In 2003 Bernstein wrote a series of notes on a hypothetical
+  build system of his own devising. He never publicly released any code, but his
+  insightful comments inspired many others.
   ([October 13, 2003](https://web.archive.org/web/*/http://cr.yp.to/redo.html)
   – date from WayBackMachine)
 
