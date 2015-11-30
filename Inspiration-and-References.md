@@ -44,9 +44,9 @@ find for each project (date of first git commit, unless explicitly stated).
 * **[credo](https://github.com/catenate/credo)** (by Jason Catena) – Written in
   *[Inferno SH](http://www.vitanuova.com/inferno/papers/sh.html)*. This is a
   slightly different take on redo (for one, the commands does not start with
-  the expected `credo-`, and build metadata is written in the target directory,
-  cluttering, but also creating an interface for higher-level build tools).
-  ([June 15, 2012](https://github.com/catenate/credo/commit/42c8192d)
+  the expected `credo-` prefix, and build metadata is written in the target
+  directory, cluttering, but also creating an interface for higher-level build
+  tools). ([June 15, 2012](https://github.com/catenate/credo/commit/42c8192d)
 
 * **[Pollard redo](http://homepage.ntlworld.com/jonathan.deboynepollard/Softwares/redo.html)**
   (by Jonathan de Boyne Pollard) – Written in *C.* A small reimplementation of
@@ -88,7 +88,7 @@ been omitted below for brevity.
 
 * [**Redo from Scratch**](http://pozorvlak.livejournal.com/159126.html?nojs=1)
   (by pozorvlak) – Starting off by saing ‘I think that djb redo will turn out
-  to be the Git of build systems‘ pozorvlak goes on to talk about the obstacles
+  to be the Git of build systems’ pozorvlak goes on to talk about the obstacles
   redo faces in order to become ‘the git of build systems.’ (January 12, 2011)
 
 * [**Four Interesting Build Tools**](http://neilmitchell.blogspot.se/2012/02/four-interesting-build-tools.html)
