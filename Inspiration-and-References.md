@@ -22,7 +22,7 @@ find for each project (date of first git commit, unless explicitly stated).
   [redo-ifchange](http://grosskurth.ca/xredo/20070117/redo-ifchange)). He also
   held a presentation,
   “[Reliable Software Rebuilding,](http://grosskurth.ca/talks.html)” in which
-  he discusses some of the ideas. (April 10, 2006 – date from slides)
+  he discussed some of the ideas. (April 10, 2006 – date from slides)
 
 * **[tup](http://gittup.org/tup/)** ([GitHub](https://github.com/gittup/tup))
   (by Mike Shal) – Written in *C.* Tup seems not to have been inspired by redo
@@ -46,7 +46,7 @@ find for each project (date of first git commit, unless explicitly stated).
   slightly different take on redo (for one, the commands does not start with
   the expected `credo-` prefix, and build metadata is written in the target
   directory, cluttering, but also creating an interface for higher-level build
-  tools). ([June 15, 2012](https://github.com/catenate/credo/commit/42c8192d)
+  tools). ([June 15, 2012](https://github.com/catenate/credo/commit/42c8192d))
 
 * **[Pollard redo](http://homepage.ntlworld.com/jonathan.deboynepollard/Softwares/redo.html)**
   (by Jonathan de Boyne Pollard) – Written in *C.* A small reimplementation of
@@ -70,6 +70,12 @@ find for each project (date of first git commit, unless explicitly stated).
   compatibility with redo, this tool is called 'gup' instead. See:
   “[Announcing the gup build tool.](http://gfxmonk.net/2013/12/26/announcing-the-gup-build-tool.html)”
   ([November 2, 2013](https://github.com/gfxmonk/gup/commit/d2391f88))
+
+* **[Moskopp redo](http://news.dieweltistgarnichtso.net/bin/redo-sh.html)** (by
+  Nils Dagsson Moskopp) – Written in *Bourne Shell.* Moskopp has reimplemented
+  the redo envisioned by Apenwarr, but done so using only tools on GNU Core
+  Utilities or BusyBox, thereby speeding up dependency checks, and minimizing
+  the software that needs to be installed. (2014)
 
 
 ## Articles
